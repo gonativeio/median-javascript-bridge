@@ -31,7 +31,7 @@ export namespace RevenueCat {
   export type GetAttributionStatusResponse = {
     enabled: boolean;
     supported: boolean;
-  }
+  };
 
   export type GetOfferingsResponse = {
     error?: {

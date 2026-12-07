@@ -40,6 +40,7 @@ namespace Median {
   ///////////////////////////////
   export const adjust = plugins.adjust;
   export const admob = plugins.admob;
+  export const adobeAnalytics = plugins.adobeAnalytics;
   export const ageSafety = plugins.ageSafety;
   export const appreview = plugins.appreview;
   export const appsflyer = plugins.appsflyer;
@@ -180,6 +181,7 @@ export default Median;
 //           Types           //
 ///////////////////////////////
 export { AppsFlyer } from './types/appsflyer.js';
+export { AdobeAnalytics } from './types/adobeAnalytics.js';
 export { Clerk } from './types/clerk.js';
 export { CustomerIo } from './types/customerio.js';
 export { FirebaseMessaging } from './types/firebaseMessaging.js';

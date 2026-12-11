@@ -47,6 +47,7 @@ namespace Median {
   export const auth = plugins.auth;
   export const auth0 = plugins.auth0;
   export const autorefresh = plugins.autorefresh;
+  export const backgroundAudio = plugins.backgroundAudio;
   export const backgroundLocation = plugins.backgroundLocation;
   export const backgroundMedia = plugins.backgroundMedia;
   export const barcode = plugins.barcode;
@@ -181,6 +182,7 @@ export default Median;
 //           Types           //
 ///////////////////////////////
 export { AppsFlyer } from './types/appsflyer.js';
+export { BackgroundAudio } from './types/backgroundAudio.js';
 export { Clerk } from './types/clerk.js';
 export { CustomerIo } from './types/customerio.js';
 export { FirebaseMessaging } from './types/firebaseMessaging.js';

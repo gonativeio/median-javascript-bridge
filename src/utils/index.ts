@@ -19,6 +19,10 @@ export function createTempFunctionName(prefix = '_median_temp_') {
   return prefix + Math.random().toString(36).slice(2);
 }
 
+export function isAndroid() {
+  return !!window?.JSBridge?.postMessage;
+}
+
 // GoNativeJSBridgeLibrary.js
 export function addCallbackFunction(callbackFunction: string | ((data?: AnyData) => void), persistCallback?: boolean) {
   if (typeof callbackFunction === 'string') {
@@ -82,7 +86,7 @@ export function addCommandCallback<T = AnyData>(
     params.callback = tempFunctionName;
     return new Promise(function (resolve, reject) {
       (window[tempFunctionName as AnyData] as AnyData) = function (data: T) {
-        if (data && typeof data === 'object' && 'error' in data && typeof data.error === 'string') {
+        if (data && typeof data === 'object' && 'error' in data) {
           reject(data);
         } else {
           resolve(data);

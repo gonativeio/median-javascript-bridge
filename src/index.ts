@@ -21,6 +21,7 @@ namespace Median {
   export const jsNavigation = commands.general.jsNavigation;
   export const keyboard = commands.general.keyboard;
   export const nativebridge = commands.general.nativebridge;
+  export const navigation = commands.general.navigation;
   export const navigationLevels = commands.general.navigationLevels;
   export const navigationMaxWindows = commands.general.navigationMaxWindows;
   export const navigationTitles = commands.general.navigationTitles;
@@ -55,14 +56,17 @@ namespace Median {
   export const branch = plugins.branch;
   export const calendar = plugins.calendar;
   export const card_io = plugins.card_io;
+  export const clerk = plugins.clerk;
   export const contacts = plugins.contacts;
   export const cordial = plugins.cordial;
+  export const customerio = plugins.customerio;
   export const documentScanner = plugins.documentScanner;
   export const downloads = plugins.downloads;
   export const esmiley = plugins.esmiley;
   export const facebook = plugins.facebook;
   export const firebaseAnalytics = plugins.firebaseAnalytics;
   export const firebaseCrashlytics = plugins.firebaseCrashlytics;
+  export const firebaseMessaging = plugins.firebaseMessaging;
   export const grow = plugins.grow;
   export const haptics = plugins.haptics;
   export const healthBridge = plugins.healthBridge;
@@ -70,6 +74,7 @@ namespace Median {
   export const intentedge = plugins.intentedge;
   export const intercom = plugins.intercom;
   export const iterable = plugins.iterable;
+  export const jwplayer = plugins.jwplayer;
   export const kaltura = plugins.kaltura;
   export const keychainSwift = plugins.keychainSwift;
   export const klaviyo = plugins.klaviyo;
@@ -85,6 +90,7 @@ namespace Median {
   export const permissions = plugins.permissions;
   export const plaid = plugins.plaid;
   export const revenueCat = plugins.revenueCat;
+  export const salesforceCloud = plugins.salesforceCloud;
   export const shareIntoApp = plugins.shareIntoApp;
   export const socialLogin = plugins.socialLogin;
   export const socialShare = plugins.socialShare;
@@ -177,5 +183,11 @@ export default Median;
 ///////////////////////////////
 export { AppsFlyer } from './types/appsflyer.js';
 export { BackgroundAudio } from './types/backgroundAudio.js';
+export { Clerk } from './types/clerk.js';
+export { CustomerIo } from './types/customerio.js';
+export { FirebaseMessaging } from './types/firebaseMessaging.js';
 export { HealthBridge } from './types/healthBridge.js';
+export { JWPlayer } from './types/jwplayer.js';
 export { MasterLock } from './types/masterlock.js';
+export { RevenueCat } from './types/revenueCat.js';
+export { SalesforceCloud } from './types/salesforceCloud.js';

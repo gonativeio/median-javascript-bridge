@@ -463,7 +463,10 @@ const statusbar = {
 
 type TabNavigationItem = {
   icon: string;
+  inactiveIcon?: string;
   label?: string;
+  regex?: string | string[];
+  selected?: boolean;
   url: string;
 };
 

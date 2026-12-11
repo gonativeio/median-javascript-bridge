@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       id-token: write
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -35,6 +35,7 @@ jobs:
         run: |
           PACKAGE_VERSION=$(node -p "require('./package.json').version")
           echo "Current version: $PACKAGE_VERSION"
+          echo "version=$PACKAGE_VERSION" >> $GITHUB_OUTPUT
           if npm view . versions --json | grep -q "\"$PACKAGE_VERSION\""; then
             echo "Version $PACKAGE_VERSION already published, skipping"
             echo "is_published=true" >> $GITHUB_OUTPUT
@@ -46,3 +47,10 @@ jobs:
       - name: Publish to NPM
         if: steps.check-version.outputs.is_published == 'false'
         run: npm publish --provenance
+
+      - name: Create GitHub release
+        if: steps.check-version.outputs.is_published == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.check-version.outputs.version }}
+        run: gh release create "v$VERSION" --target "$GITHUB_SHA" --title "v$VERSION" --generate-notes

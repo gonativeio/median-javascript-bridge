@@ -50,6 +50,7 @@ export { default as permissions } from './permissions.js';
 export { default as plaid } from './plaid.js';
 export { default as revenueCat } from './revenueCat.js';
 export { default as salesforceCloud } from './salesforceCloud.js';
+export { default as sendbird } from './sendbird.js';
 export { default as shareIntoApp } from './shareIntoApp.js';
 export { default as socialLogin } from './socialLogin.js';
 export { default as socialShare } from './socialShare.js';

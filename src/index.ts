@@ -91,6 +91,7 @@ namespace Median {
   export const plaid = plugins.plaid;
   export const revenueCat = plugins.revenueCat;
   export const salesforceCloud = plugins.salesforceCloud;
+  export const sendbird = plugins.sendbird;
   export const shareIntoApp = plugins.shareIntoApp;
   export const socialLogin = plugins.socialLogin;
   export const socialShare = plugins.socialShare;

@@ -39,7 +39,7 @@ const firebaseAnalytics = {
     collection: function (enabled: boolean) {
       addCommand('median://firebaseAnalytics/event/collection?enabled=' + enabled);
     },
-    setUser: function (params: { ID: string }) {
+    setUser: function (params: { ID: string | null }) {
       addCommand('median://firebaseAnalytics/event/setUser', params);
     },
     setUserProperty: function (params: { key: string; value: string }) {
